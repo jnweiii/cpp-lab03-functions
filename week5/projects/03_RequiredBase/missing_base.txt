@@ -1,0 +1,5 @@
+main.cpp
+main.cpp(16): error C2512: “Base”: 没有合适的默认构造函数可用
+main.cpp(4): note: 参见“Base”的声明
+main.cpp(17): error C2512: “Base”: 没有合适的默认构造函数可用
+main.cpp(4): note: 参见“Base”的声明

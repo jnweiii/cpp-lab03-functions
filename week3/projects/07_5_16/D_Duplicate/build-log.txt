@@ -1,0 +1,5 @@
+  a.cpp
+  b.cpp
+  正在生成代码...
+b.obj : error LNK2005: "void __cdecl f(int)" (?f@@YAXH@Z) 已经在 a.obj 中定义 [D_Duplicate.vcxproj]
+build\D_Duplicate.exe : fatal error LNK1169: 找到一个或多个多重定义的符号 [D_Duplicate.vcxproj]

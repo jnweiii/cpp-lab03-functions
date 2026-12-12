@@ -1,0 +1,4 @@
+TRAPZ Int: 0.5548952  [0, 2]
+Int [1, 2]: 0.2826969
+Int [0, 1]: 0.2721982
+Additivity difference: 1.569301e-08

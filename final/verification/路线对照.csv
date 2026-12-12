@@ -1,0 +1,19 @@
+﻿搜索方法,案例,可达,路径长度（步，-1 表示不可达）,有效出队节点数（个）,案例自检
+A*,open,是,6,7,PASS
+A*,detour,是,10,17,PASS
+A*,tunnel,是,22,23,PASS
+A*,blocked,否,-1,15,PASS
+A*,same,是,0,1,PASS
+A*,pocket,是,15,32,PASS
+BFS,open,是,6,29,PASS
+BFS,detour,是,10,28,PASS
+BFS,tunnel,是,22,23,PASS
+BFS,blocked,否,-1,15,PASS
+BFS,same,是,0,1,PASS
+BFS,pocket,是,15,48,PASS
+Dijkstra,open,是,6,29,PASS
+Dijkstra,detour,是,10,28,PASS
+Dijkstra,tunnel,是,22,23,PASS
+Dijkstra,blocked,否,-1,15,PASS
+Dijkstra,same,是,0,1,PASS
+Dijkstra,pocket,是,15,48,PASS

@@ -1,0 +1,13 @@
+c 5
+d 0 5000 salary
+c 15
+w 2 2000 buy a cell
+c 25
+d 1 10000 sell stock 0323
+n
+d 2 2016 repay the credit
+c 5
+d 0 5500 salary
+n
+s
+e

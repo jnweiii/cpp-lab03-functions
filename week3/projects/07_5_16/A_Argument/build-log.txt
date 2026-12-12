@@ -1,0 +1,6 @@
+  main.cpp
+main.cpp(3,5): error C2660: “f”: 函数不接受 1 个参数 [A_Argument.vcxproj]
+      main.cpp(1,6):
+      参见“f”的声明
+      main.cpp(3,5):
+      尝试匹配参数列表“(int)”时

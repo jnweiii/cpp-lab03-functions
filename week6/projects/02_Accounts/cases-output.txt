@@ -1,0 +1,36 @@
+2008-11-1 #S3755217 created
+2008-11-1 #02342342 created
+2008-11-1 #C5392394 created
+(d)deposit (w)withdraw (s)show (c)change day (n)next month (e)exit
+2008-11-1 Total: 0.00 command> 
+Invalid day
+2008-11-1 Total: 0.00 command> 
+2008-11-15 Total: 0.00 command> 
+You cannot specify a previous day
+2008-11-15 Total: 0.00 command> 
+Invalid account or amount
+2008-11-15 Total: 0.00 command> 
+Invalid account or amount
+2008-11-15 Total: 0.00 command> 
+Invalid account or amount
+2008-11-15 Total: 0.00 command> 
+#S3755217 Error: Insufficient balance
+2008-11-15 Total: 0.00 command> 
+#C5392394 Error: Credit limit exceeded
+2008-11-15 Total: 0.00 command> 
+Invalid amount
+2008-11-15 Total: 0.00 command> 
+Invalid amount
+2008-11-15 Total: 0.00 command> 
+Invalid amount
+2008-11-15 Total: 0.00 command> 
+Invalid command
+2008-11-15 Total: 0.00 command> 
+2008-11-15 #S3755217 10.50 10.50 valid
+2008-11-15 Total: 10.50 command> 
+2008-11-15 #S3755217 -10.50 0.00 clear
+2008-11-15 Total: 0.00 command> 
+[0] S3755217 Balance: 0.00
+[1] 02342342 Balance: 0.00
+[2] C5392394 Balance: 0.00 Available credit: 10000.00
+2008-11-15 Total: 0.00 command> 

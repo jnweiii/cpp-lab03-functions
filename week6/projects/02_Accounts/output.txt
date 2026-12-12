@@ -1,0 +1,29 @@
+2008-11-1 #S3755217 created
+2008-11-1 #02342342 created
+2008-11-1 #C5392394 created
+(d)deposit (w)withdraw (s)show (c)change day (n)next month (e)exit
+2008-11-1 Total: 0.00 command> 
+2008-11-5 Total: 0.00 command> 
+2008-11-5 #S3755217 5000.00 5000.00 salary
+2008-11-5 Total: 5000.00 command> 
+2008-11-15 Total: 5000.00 command> 
+2008-11-15 #C5392394 -2000.00 -2000.00 buy a cell
+2008-11-15 Total: 3000.00 command> 
+2008-11-25 Total: 3000.00 command> 
+2008-11-25 #02342342 10000.00 10000.00 sell stock 0323
+2008-11-25 Total: 13000.00 command> 
+2008-12-1 #C5392394 -16.00 -2016.00 interest
+2008-12-1 Total: 12984.00 command> 
+2008-12-1 #C5392394 2016.00 0.00 repay the credit
+2008-12-1 Total: 15000.00 command> 
+2008-12-5 Total: 15000.00 command> 
+2008-12-5 #S3755217 5500.00 10500.00 salary
+2008-12-5 Total: 20500.00 command> 
+2009-1-1 #S3755217 17.77 10517.77 interest
+2009-1-1 #02342342 15.16 10015.16 interest
+2009-1-1 #C5392394 -50.00 -50.00 annual fee
+2009-1-1 Total: 20482.93 command> 
+[0] S3755217 Balance: 10517.77
+[1] 02342342 Balance: 10015.16
+[2] C5392394 Balance: -50.00 Available credit: 9950.00
+2009-1-1 Total: 20482.93 command> 

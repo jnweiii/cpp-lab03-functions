@@ -1,0 +1,5 @@
+Base default constructible: true
+Before setA: b1=0,b2=12
+After setA:
+a=3,b=0
+a=4,b=12

@@ -1,0 +1,7 @@
+start  (2, -1)
+++p  result (3, 0)  now (3, 0)
+p++  result (3, 0)  now (4, 1)
+--p  result (3, 0)  now (3, 0)
+p--  result (3, 0)  now (2, -1)
+prefix refers to p: true
+saved copies: (3, 0)  (3, 0)

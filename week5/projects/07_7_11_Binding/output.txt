@@ -1,0 +1,9 @@
+Object:
+DerivedClass::fn1
+DerivedClass::fn2
+BaseClass*:
+BaseClass::fn1
+BaseClass::fn2
+DerivedClass*:
+DerivedClass::fn1
+DerivedClass::fn2

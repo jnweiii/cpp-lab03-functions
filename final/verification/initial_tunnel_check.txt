@@ -1,0 +1,5 @@
+校园配送机器人寻路系统
+case       steps   A*   BFS   Dijkstra   check
+open       6       7    29    29         PASS
+detour     10      17   28    28         PASS
+tunnel     22      23   23    23         FAIL

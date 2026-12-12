@@ -1,0 +1,5 @@
+Rectangle: 12.0000
+Circle: 12.5664
+Square: 25.0000
+Zero width: 0.0000
+Negative radius: Length must be nonnegative

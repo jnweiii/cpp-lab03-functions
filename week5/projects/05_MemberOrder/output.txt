@@ -1,0 +1,6 @@
+constructing B2 2
+constructing B1 1
+constructing B3 *
+constructing B1 3
+constructing B2 4
+constructing B3 *

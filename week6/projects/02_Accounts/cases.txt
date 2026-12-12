@@ -1,0 +1,16 @@
+c 31
+c 15
+c 14
+d 3 10 invalid index
+d -1 10 invalid negative index
+d 1 abc
+w 0 10 insufficient
+w 2 10001 excessive
+w 2 -2 negative
+d 1 0 zero
+d 1 0.123 precision
+?
+d 0 10.50 valid
+w 0 10.50 clear
+s
+e

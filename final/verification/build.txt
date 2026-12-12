@@ -1,0 +1,10 @@
+MSBuild.exe CampusRoute.sln /nologo /v:minimal /p:Configuration=Debug /p:Platform=x64 /nr:false /p:UseMultiToolTask=false /p:PreferredToolArchitecture=x64
+
+  main.cpp
+  route.cpp
+  storage.cpp
+  tests.cpp
+  正在生成代码...
+  CampusRoute.vcxproj -> .\build\CampusRoute.exe
+
+Exit code 0
