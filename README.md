@@ -16,7 +16,7 @@
 | [week4](week4/README.md) | 课件 06　数组、指针和字符串 | [PDF](<week4/report/数组、指针和字符串_卫金男_2024301051244.pdf>) · [Word](<week4/report/数组、指针和字符串_卫金男_2024301051244.docx>) |
 | [week5](week5/README.md) | 课件 07　类的继承，5 个课堂练习与 3 道编程题 | [PDF](<week5/report/类的继承_卫金男_2024301051244.pdf>) · [Word](<week5/report/类的继承_卫金男_2024301051244.docx>) |
 | [week6](week6/README.md) | 课件 08　多态性，2 个课堂实例与 2 道编程题 | [PDF](<week6/report/多态性_卫金男_2024301051244.pdf>) · [Word](<week6/report/多态性_卫金男_2024301051244.docx>) |
-| [final](final/README.md) | 综合实验 11　校园配送机器人寻路 | [PDF](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.pdf>) · [Word](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.docx>) |
+| [final](final/README.md) | 综合实验 11　校园配送机器人寻路 | [运行演示 MP4](https://raw.githubusercontent.com/jnweiii/cpp-lab03-functions/main/final/CampusRoute-demo.mp4) · [时间目录](final/README.md#运行演示) · [PDF](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.pdf>) · [Word](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.docx>) |
 
 ## 单步调试
 
