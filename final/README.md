@@ -4,11 +4,15 @@
 
 高级语言程序设计综合实验，第 11 题。
 
-**[打开珞珈行网页版](https://notix.cn/campusroute/)**　·　**[下载 Chrome 演示录像](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-Web-Chrome.mp4)**
+**[在线体验珞珈行 4.0](https://notix.cn/campusroute/)**　·　[原题演示](https://notix.cn/campusroute/classic/)　·　[下载完整录屏](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v4.0/CampusRoute-4.0-Web-Chrome-1440p60.mp4)　·　[演示时间表](#运行演示)
 
-在电脑浏览器打开网页，点击左下角的“完整演示”即可看完全程，按 Esc 可退出。也可以自己动手，在“武汉大学 · 樱园”任务中选“路障”，封闭樱花大道第 11 行第 21 列。路线会从 34 步变为 74 步。切换 A*、BFS 和 Dijkstra，对照最短步数和搜索范围。
+### 在浏览器中体验
 
-网页通过 WebAssembly 在浏览器里运行 C++ 寻路算法。手动操作时，“保存”会下载 TXT 文件，“导入”可以重新读取。自动演示使用独立的浏览器存档，刷新页面后读回并复算。
+1. **看校园配送。** 打开全景地图，点击右上角的「十二景巡演」。配送车从武汉大学牌楼出发，在于刚·宋晓楼和东门停靠，经过樱园、九一二操场和凌波门。巡演中可以暂停、跳到指定地点，也可以按 Esc 退出。
+2. **试一次封路。** 回到「配送规划」，点击「试一处封路」，观察改道前后的路线与步数。切换 A*、BFS 和 Dijkstra，比较三种算法找到的最短路径。
+3. **复现第 11 题。** 点击「原题演示」，在「武汉大学 · 樱园」任务中选择「路障」，封闭樱花大道第 11 行第 21 列。路线从 34 步变为 74 步。可以逐步查看搜索过程，也可以点击「完整演示」自动回放操作。
+
+网页通过 WebAssembly 在浏览器里运行 C++ 寻路算法。原题演示保留 30 行、40 列的网格上限，按上下左右四个方向移动，每步代价为 1。手动操作时，「保存」会下载 TXT 文件，「导入」可以读回地图和起终点。自动演示使用独立的浏览器存档，刷新页面后读回并复算。
 
 ## 源码与报告
 
@@ -21,28 +25,32 @@
 
 ## 运行演示
 
-**[网页版录屏（MP4）](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-Web-Chrome.mp4)**　·　[在线体验](https://notix.cn/campusroute/)　·　[所有视频](https://github.com/jnweiii/cpp-lab03-functions/releases/tag/campusroute-demo-v3.1)
+**[下载 4.0 完整录屏（MP4，约 654 MB）](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v4.0/CampusRoute-4.0-Web-Chrome-1440p60.mp4)**　·　[GitHub 发布页](https://github.com/jnweiii/cpp-lab03-functions/releases/tag/campusroute-demo-v4.0)　·　[在线体验](https://notix.cn/campusroute/)　·　[原题演示](https://notix.cn/campusroute/classic/)
 
-时长 03:44，2560 × 1440，30 帧/秒，中文步骤提示，无音轨。在 Chrome 中录制了线上站点的“完整演示”，网页自动执行操作并显示指针。视频略去浏览器调试提示和刷新时的加载等待。
+全片 4 分 54.9 秒，2560 × 1440，60 帧/秒，无音轨，内含 31 个章节。录屏在本机 Chrome 中自动操作，地址栏显示本地预览地址。画面按演示时间轴采集后恢复正常速度，保留标签页、书签和地址栏，剪去了浏览器调试提示条。
 
 | 时间 | 演示内容 |
-|---|---|
-| 00:00 | 武汉大学樱园 · 校园配送机器人 |
-| 00:21 | 对比 A*、BFS 与 Dijkstra 的搜索过程 |
-| 00:35 | 校园巡游 · 前方施工与重新规划 |
-| 01:29 | 换站并撤销 · 行政楼到老图书馆 |
-| 01:42 | 封闭樱花大道 · 34 步改道为 74 步 |
-| 01:59 | 单步跟踪前驱更新，检查路径坐标 |
-| 02:16 | 保存任务并刷新页面 |
-| 02:24 | 读回存档，复算封路后的最短路径 |
-| 02:29 | 五类地图 · 空地图、绕行、通道、不可达和起终点重合 |
-| 02:54 | 校验重名，创建地图、设置路障并删除测试任务 |
-| 03:18 | 运行 C++ 自动测试 |
-| 03:23 | 核对九个站点的 81 组起终点 |
-| 03:29 | 跟车回放和验证结果 |
+| --- | --- |
+| 00:00 | 规划配送路线，试封道路，对照三种算法并撤销路障 |
+| 00:18 | 武汉大学牌楼，开始十二景巡演 |
+| 00:38 | 于刚·宋晓楼，00:47 转到东门 |
+| 01:01 | 落英湖畔与万林艺术博物馆 |
+| 01:20 | 樱花大道、老斋舍和老图书馆 |
+| 01:45 | 九一二操场与运动场边 |
+| 02:02 | 湖滨路封闭，重新规划路线 |
+| 02:22 | 凌波门栈桥与珞珈山水塔 |
+| 02:50 | 原题演示，切换站点并撤销 |
+| 03:01 | 封闭樱花大道，原路线 34 步，改道后 74 步 |
+| 03:12 | 对照 BFS 和 Dijkstra，逐步跟踪前驱与坐标 |
+| 03:32 | 保存地图和起终点，刷新页面后读回 |
+| 03:45 | 测试空地图、绕行、狭长通道、不可达和起终点重合 |
+| 04:08 | 检查重名，创建地图，添加路障并删除临时任务 |
+| 04:31 | C++ 自动验证与 9 个站点的 81 组起终点测试 |
+| 04:41 | 跟车回放与验证结果 |
 
-### 其他版本
+### 历史录屏
 
+- [网页版 3.1 录屏（03:44）](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-Web-Chrome.mp4)展示樱园路线与原有操作流程。
 - [桌面版 3.1 录屏（03:53）](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-demo-1440p.mp4)演示了如何在退出程序后重新打开存档。
 - [控制台版原录屏](CampusRoute-demo.mp4)对应下文的菜单操作。
 

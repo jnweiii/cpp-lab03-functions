@@ -4,7 +4,9 @@
 学号：2024301051244  
 专业：人工智能专业
 
-**珞珈行 3.1 · 校园配送机器人**　[在线体验](https://notix.cn/campusroute/) · [网页版录屏](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-Web-Chrome.mp4) · [演示时间表](final/README.md#运行演示)
+**珞珈行 4.0 · 校园配送机器人**　[在线体验](https://notix.cn/campusroute/) · [原题演示](https://notix.cn/campusroute/classic/) · [下载录屏](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v4.0/CampusRoute-4.0-Web-Chrome-1440p60.mp4) · [演示时间表](final/README.md#运行演示)
+
+在武汉大学全景地图中点击「十二景巡演」，沿配送路线看于刚·宋晓楼、老图书馆和九一二操场。要亲自设置路障或跟踪搜索过程，可直接进入「原题演示」。
 
 ## 作业目录
 
@@ -18,7 +20,7 @@
 | [week4](week4/README.md) | 课件 06　数组、指针和字符串 | [PDF](<week4/report/数组、指针和字符串_卫金男_2024301051244.pdf>) · [Word](<week4/report/数组、指针和字符串_卫金男_2024301051244.docx>) |
 | [week5](week5/README.md) | 课件 07　类的继承，5 个课堂练习与 3 道编程题 | [PDF](<week5/report/类的继承_卫金男_2024301051244.pdf>) · [Word](<week5/report/类的继承_卫金男_2024301051244.docx>) |
 | [week6](week6/README.md) | 课件 08　多态性，2 个课堂实例与 2 道编程题 | [PDF](<week6/report/多态性_卫金男_2024301051244.pdf>) · [Word](<week6/report/多态性_卫金男_2024301051244.docx>) |
-| [final](final/README.md) | 综合实验 11　校园配送机器人寻路 | [在线体验](https://notix.cn/campusroute/) · [网页版录屏](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v3.1/CampusRoute-3.1-Web-Chrome.mp4) · [时间目录](final/README.md#运行演示) · [PDF](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.pdf>) · [Word](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.docx>) |
+| [final](final/README.md) | 综合实验 11　校园配送机器人寻路 | [在线体验](https://notix.cn/campusroute/) · [原题演示](https://notix.cn/campusroute/classic/) · [下载录屏](https://github.com/jnweiii/cpp-lab03-functions/releases/download/campusroute-demo-v4.0/CampusRoute-4.0-Web-Chrome-1440p60.mp4) · [演示时间表](final/README.md#运行演示) · [PDF](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.pdf>) · [Word](<final/report/校园配送机器人寻路系统_卫金男_2024301051244.docx>) |
 
 ## 单步调试
 
