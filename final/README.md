@@ -1,6 +1,6 @@
 # 校园配送机器人寻路系统
 
-[单步调试原图](screenshots/README.md) · [报告第 9–10 页](<report/校园配送机器人寻路系统_卫金男_2024301051244.pdf#page=9>)
+[单步调试原图](screenshots/README.md) · [报告第 30 页](<report/校园配送机器人寻路系统_卫金男_2024301051244.pdf#page=30>)
 
 高级语言程序设计综合实验，第 11 题。
 
@@ -16,11 +16,11 @@
 
 ## 源码与报告
 
-本目录的工程和实验报告对应控制台版，本机编译只需要 Visual Studio 和 C++ 标准库。
+本目录提供控制台工程，可用 Visual Studio 和 C++ 标准库编译。35 页报告还介绍了校园全景、原题演示和单步调试。附录 C 中的途经站优化在本地扩展中验证，线上 4.0 按选定的站序配送。
 
 - [打开解决方案](CampusRoute/CampusRoute.sln)　选择 Debug、x64，按 Ctrl+F5。解压时请保留整个 CampusRoute 目录。
 - [编译方法、存档格式和答辩准备](CampusRoute/README.md)　[复验过程和实际输出](verification/README.md)
-- [PDF 报告](report/校园配送机器人寻路系统_卫金男_2024301051244.pdf)　[Word 报告](report/校园配送机器人寻路系统_卫金男_2024301051244.docx)　[高清逐页图](report/pages/)
+- [PDF 报告](report/校园配送机器人寻路系统_卫金男_2024301051244.pdf)　[Word 报告](report/校园配送机器人寻路系统_卫金男_2024301051244.docx)　[旧版报告逐页图](report/pages/)
 - [算法对照表](verification/路线对照.png)　[对照表数据](verification/路线对照.csv)　[路线回放](路线回放.html)
 
 ## 运行演示

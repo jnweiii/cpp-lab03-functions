@@ -4,7 +4,7 @@
 
 - [实验报告（PDF，12 页）](report/数组、指针和字符串_卫金男_2024301051244.pdf)
 - [可编辑的 Word 报告](report/数组、指针和字符串_卫金男_2024301051244.docx)
-- [逐页高清图片（300 dpi）](report/pages)
+- [旧版报告逐页图（300 dpi）](report/pages)
 - [报告使用的 Visual Studio 原始截图](screenshots)
 
 用 Visual Studio 打开 [Lab06.sln](projects/Lab06.sln)，选择 Debug、x64，再将需要运行的题目设为启动项目。每题也有独立解决方案。程序使用 C++17，运行结果保存在各项目的 output.txt，6-21 和 6-22 从对应的 input.txt 读取一整行。

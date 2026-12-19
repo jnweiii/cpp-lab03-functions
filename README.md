@@ -30,12 +30,13 @@
 | --- | --- | --- |
 | 继承与构造顺序 | [8 组](week5/screenshots/README.md) | 13–28 |
 | 多态与运算符重载 | [4 组](week6/screenshots/README.md) | 8–15 |
-| 校园配送机器人 A* 路径回溯 | [1 组](final/screenshots/README.md) | 9–10 |
+| 校园配送机器人 A* 路径回溯 | [1 组](final/screenshots/README.md) | 30 |
 
 ## 查看和运行
 
 - 在各项目目录打开 .sln 文件，使用 Visual Studio 的 C++ 桌面开发环境。新项目选择 Debug 和 x64。不同题目分别生成，避免将多个 main 链接进同一程序。
-- 前四次作业沿用已保留的版本。第三次报告保留初始情况，请配合 [5-16 补充报告](week3/report/5-16_编译与链接.pdf) 阅读。5-16 的 A、B、D 三个工程和独立的 diagnostics 项目有意复现错误，预期诊断见各题说明。
+- 共 8 份报告，合计 190 页。请以表中的 PDF 和 Word 为准，各目录下的 `report/pages` 保留了早期版本的逐页图。
+- 第三次实验请配合 [5-16 补充报告](week3/report/5-16_编译与链接.pdf) 阅读。5-16 的 A、B、D 三个工程和独立的 diagnostics 项目有意复现错误，预期诊断见各题说明。
 - [第七章笔记](week5/实验笔记.md)和[第八章笔记](week6/实验笔记.md)列出了各题的断点和观察值。代码节选及标准输出采用可复制文字。
 - [综合实验演示说明](final/README.md)　[路线回放](final/路线回放.html)　[复验记录](final/verification/README.md)
 
